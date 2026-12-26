@@ -2,12 +2,12 @@
 
 <h1 align="center">Hi 👋, I'm Muhammad Tahir</h1>
 <h3 align="center">
-  A passionate Computer Science graduate from FAST NUCES, Karachi — exploring the world through code and innovation!
+  A passionate Computer Science graduate from FAST NUCES, Karachi,  exploring the world through code and innovation!
 </h3>
 
 <p align="center">
-  🚀 I’m currently working as an <strong>Associate Software Developer @ Ikhwatech</strong> building full‑stack applications
-  and modern backend services. I ❤️ clean architecture, scalable systems, and continuous learning.
+  🚀 I’m currently working as an <strong>Associate Software Developer @ Ikhwatech</strong> building AI Automations, full‑stack applications, 
+  and modern workflow services. I ❤️ clean architecture, scalable systems, and continuous learning.
 </p>
 
 ---
@@ -15,7 +15,7 @@
 ### 👨‍💻 About Me
 
 <p align="center">
-📍 Based in Karachi, Pakistan 🇵🇰 • 💼 Backend & Full‑Stack • ⚙️ Automation • 🌐 Open to Collaboration  
+📍 Based in Kuala Lumpur, Malaysia • 💼 Full‑Stack • ⚙️ AI Automation • 🌐 Open to Collaboration  
 </p>
 
 ---
